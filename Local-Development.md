@@ -1,0 +1,42 @@
+# First Time Setup & Dependencies
+Install docker  
+Install rbenv  
+Install the right version of ruby with rbenv
+```
+git clone https://github.com/asuc-octo/Beehive.git
+git clone https://github.com/LEON-MING/beehive-secrets
+cp beehive-secrets/.env Beehive/
+cp beehive-secrets/database.yml Beehive/config/
+cp beehive-secrets/Dockerrun.aws.json Beehive/
+gem install bundler
+brew install libpqxx
+cd Beehive
+bundle // re-run whenever you add or remove gems from the Gemfile
+```
+
+# Running the Server
+Locally this can take 1 of 2 forms.  
+Method 1: Spinning up the Docker container
+```
+cd Beehive
+docker-compose up --build
+sudo vim /etc/hosts
+add “127.0.0.1 beehive.berkeley.edu” to the end of /etc/hosts
+
+```
+Method 2: Running Puma, the local app server.
+```
+cd Beehive
+rails serve
+```
+The second method is sufficient most of the time, but the first one is very helpful if you would like to emulate the production environment.
+
+
+# Some quick git commands:
+```
+git pull
+git push origin [branch-name]
+git remote -v // view all remote locations/repos
+git branch // view branches and which one you’re on
+git checkout [branch-name] // go to branch-name
+```
