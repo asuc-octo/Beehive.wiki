@@ -1,7 +1,11 @@
 # First Time Setup & Dependencies
 Install docker  
 Install rbenv  
-Install the right version of ruby with rbenv
+Install the right version of ruby with rbenv (2.5.6)
+```
+rbenv global 2.5.6
+rbenv rehash
+```
 ```
 git clone https://github.com/asuc-octo/Beehive.git
 git clone https://github.com/LEON-MING/beehive-secrets
