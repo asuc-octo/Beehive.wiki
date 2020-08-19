@@ -31,7 +31,7 @@ add “127.0.0.1 beehive.berkeley.edu” to the end of /etc/hosts
 Method 2: Running Puma, the local app server.
 ```
 cd Beehive
-rails serve
+rails serve // or rails s
 ```
 The second method is sufficient most of the time, but the first one is very helpful if you would like to emulate the production environment.
 
