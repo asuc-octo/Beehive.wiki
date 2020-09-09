@@ -14,6 +14,7 @@ cp beehive-secrets/database.yml Beehive/config/
 cp beehive-secrets/Dockerrun.aws.json Beehive/
 gem install bundler
 brew install libpqxx
+brew install postgres
 cd Beehive
 bundle // re-run whenever you add or remove gems from the Gemfile
 ```
