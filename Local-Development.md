@@ -12,6 +12,11 @@ git clone https://github.com/asuc-octo/beehive-secrets
 cp beehive-secrets/.env Beehive/
 cp beehive-secrets/database.yml Beehive/config/
 cp beehive-secrets/Dockerrun.aws.json Beehive/
+
+#Certs
+cp beehive-secrets/certs/beehive.berkeley.edu.crt Beehive/config/apache2/fullchain.pem
+cp beehive-secrets/certs/beehive.berkeley.edu.key Beehive/config/apache2/privkey.pem
+
 gem install bundler
 brew install libpqxx
 brew install postgres
