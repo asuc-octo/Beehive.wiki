@@ -24,6 +24,15 @@ cd Beehive
 bundle // re-run whenever you add or remove gems from the Gemfile
 ```
 
+# Certificates
+You may need to further set up SSL certificates on your system. 
+
+## Mac
+Spotlight Search > "Keychain Access" > File > Import Items > beehive-secrets/myCA.pem
+
+Afterwards, search `beehive.berkeley.edu` in Keychain Access > Double Click > When using this certificate > Always Trust
+
+For further information, refer to the troubleshooting wiki page.
 # Running the Server
 Locally this can take 1 of 2 forms.  
 Method 1: Spinning up the Docker container
