@@ -8,3 +8,4 @@ Please read all of these pages:
 4. [Deployment](https://github.com/asuc-octo/Beehive/wiki/Deployment)
 5. [Logistics](https://github.com/asuc-octo/Beehive/wiki/Logistics)
 6. [Dockerfile](https://github.com/asuc-octo/Beehive/wiki/Dockerfile)
+7. [Troubleshooting](https://github.com/asuc-octo/Beehive/wiki/Troubleshooting)
