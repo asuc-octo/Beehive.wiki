@@ -1,11 +1,12 @@
 # First Time Setup & Dependencies
-Install docker  
-Install rbenv  
+Install docker: https://www.docker.com/products/docker-desktop
+Install homebrew: https://brew.sh/
 Install the right version of ruby with rbenv (2.5.6)
 ```
-rbenv init #restart your terminal after this command
+brew intall rbenv
+rbenv init # restart your terminal after this command
 rbenv install 2.5.6
-rbenv global 2.5.6
+rbenv global 2.5.6 //try local in /Beehive if future steps don't work
 rbenv rehash
 ```
 ```
