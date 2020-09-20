@@ -1,6 +1,8 @@
 # First Time Setup & Dependencies
 Install docker: https://www.docker.com/products/docker-desktop
+
 Install homebrew: https://brew.sh/
+
 Install the right version of ruby with rbenv (2.5.6)
 ```
 brew intall rbenv
