@@ -3,7 +3,7 @@ Install docker
 Install rbenv  
 Install the right version of ruby with rbenv (2.5.6)
 ```
-rbenv init
+rbenv init #restart your terminal after this command
 rbenv install 2.5.6
 rbenv global 2.5.6
 rbenv rehash
