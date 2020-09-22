@@ -19,8 +19,8 @@ cp beehive-secrets/database.yml Beehive/config/
 cp beehive-secrets/Dockerrun.aws.json Beehive/
 
 #Certs
-cp beehive-secrets/certs/beehive.berkeley.edu.crt Beehive/config/apache2/fullchain.pem
-cp beehive-secrets/certs/beehive.berkeley.edu.key Beehive/config/apache2/privkey.pem
+cp beehive-secrets/certs/beehive-local.berkeley.edu.crt Beehive/config/apache2/fullchain.pem
+cp beehive-secrets/certs/beehive-local.berkeley.edu.key Beehive/config/apache2/privkey.pem
 
 gem install rails
 gem install bundler
