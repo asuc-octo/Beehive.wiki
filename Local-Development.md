@@ -46,7 +46,7 @@ Method 1: Spinning up the Docker container
 cd Beehive
 docker-compose up --build
 sudo vim /etc/hosts
-add “127.0.0.1 beehive.berkeley.edu” to the end of /etc/hosts
+add “127.0.0.1 beehive-local.berkeley.edu” to the end of /etc/hosts
 
 ```
 Method 2: Running Puma, the local app server.
