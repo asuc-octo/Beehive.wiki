@@ -35,8 +35,9 @@ You may need to further set up SSL certificates on your system.
 
 ## Mac
 Spotlight Search > "Keychain Access" > File > Import Items > beehive-secrets/myCA.pem
+Also Import Items > beehive-secrets/beehive-local.berkeley.edu.crt
 
-Afterwards, search `beehive.berkeley.edu` in Keychain Access > Double Click > When using this certificate > Always Trust
+Afterwards, search `beehive-local.berkeley.edu` in Keychain Access > Double Click > When using this certificate > Always Trust
 
 For further information, refer to the troubleshooting wiki page.
 # Running the Server
