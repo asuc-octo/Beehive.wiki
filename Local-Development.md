@@ -22,8 +22,8 @@ cp beehive-secrets/Dockerrun.aws.json Beehive/
 cp beehive-secrets/certs/beehive-local.berkeley.edu.crt Beehive/config/apache2/fullchain.pem
 cp beehive-secrets/certs/beehive-local.berkeley.edu.key Beehive/config/apache2/privkey.pem
 
-gem install rails
-gem install bundler
+sudo gem install rails
+sudo gem install bundler
 brew install libpqxx
 brew install postgres
 cd Beehive
