@@ -6,3 +6,6 @@ Resources:
 
 # Installation Problems
 
+Rbenv not changing ruby versions:
+https://stackoverflow.com/questions/10940736/rbenv-not-changing-ruby-version
+
